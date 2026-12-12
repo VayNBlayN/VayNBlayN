@@ -29,7 +29,7 @@ I like understanding how things work under the hood, from memory management in C
 | [C Learning](https://github.com/VayNBlayN/C-Learning-) | My path learning C: pointers, pointer arithmetic, dynamic memory allocation. | C |
 | [School Website](https://github.com/VayNBlayN/school-website) | Multi-page website built for school with semantic HTML5 and CSS, no frameworks. | HTML, CSS |
 
-## 🎯 What I'm working on next
+## What I'm working on next
 
 - Rebuilding the Inventory Manager in **React** with a **Node.js** backend and a database
 - Implementing classic **data structures in C** (dynamic array, linked list, hash map) with tests
