@@ -1,15 +1,15 @@
-# Hi, I'm VayNBlayN 👋
+# Hi, I'm VayNBlayN!!
 
 Final-year **Computer Science high school student** from Italy 🇮🇹, passionate about software development and mathematics.
 I like understanding how things work under the hood, from memory management in C to building web interfaces.
 
-- 🎓 Final year of an IT-focused technical high school (graduating 2027)
-- 📐 Studying university-level math on my own (currently **Multivariable Calculus**)
-- 🌱 Currently learning **C** (pointers, dynamic memory, data structures) and **React**
-- 🌍 English: **Cambridge C1 Advanced**, open to opportunities abroad
-- 📫 Contact: <!-- TODO: add your LinkedIn or a dedicated email -->
+- Final year of an IT-focused technical high school (graduating 2027)
+- Studying university-level math on my own (currently **Multivariable Calculus**)
+- Currently learning **C** (pointers, dynamic memory, data structures) and **React**
+- English: **Cambridge C1 Advanced**, open to opportunities abroad
+- Contact: <!-- TODO: add your LinkedIn or a dedicated email -->
 
-## 🛠️ Tech stack
+## Tech stack
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
